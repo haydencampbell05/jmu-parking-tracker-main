@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env*.local
+*.tsbuildinfo
+.DS_Store
+coverage
+.vercel
+.env*
+
+# keep the template (but never real env files)
+!.env.example
