@@ -12,3 +12,6 @@ coverage
 
 # keep the template (but never real env files)
 !.env.example
+
+# local-only SQL that contains secrets
+db/local/

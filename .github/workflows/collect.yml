@@ -13,14 +13,9 @@ name: Collect parking data
 # gap in the data, which is expected and handled (see README "Data
 # quality"), not silently papered over.
 on:
-  schedule:
-    # 11:00-23:59 UTC, Mon-Fri (UTC weekday) -> covers 7:00 AM through
-    # early evening ET on both EST (UTC-5) and EDT (UTC-4).
-    - cron: "* 11-23 * * 1-5"
-    # 00:00-02:00 UTC, Tue-Sat (UTC weekday) -> covers Mon-Fri evening ET
-    # (up to 9:00 PM ET), which lands after UTC midnight and therefore on
-    # the *next* UTC calendar day/weekday.
-    - cron: "* 0-2 * * 2-6"
+  # Scheduling moved to Supabase pg_cron (db/migrations/005_db_scheduler.sql):
+  # GitHub's cron is best-effort and dropped nearly every tick. This workflow
+  # stays as a manual "Run workflow" test button.
   workflow_dispatch: {} # allows manual "Run workflow" from the Actions tab for testing
 
 concurrency:

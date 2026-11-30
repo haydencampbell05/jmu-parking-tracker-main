@@ -6,8 +6,9 @@ name: Refresh aggregated stats
 # all week — cheap and idempotent, so there's no harm running it outside
 # the collection window too.
 on:
-  schedule:
-    - cron: "*/15 * * * *"
+  # Scheduling moved to Supabase pg_cron (db/migrations/005_db_scheduler.sql):
+  # GitHub's cron is best-effort and dropped nearly every tick. This workflow
+  # stays as a manual "Run workflow" test button.
   workflow_dispatch: {}
 
 jobs:
