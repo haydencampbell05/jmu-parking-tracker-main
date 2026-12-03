@@ -1,4 +1,5 @@
 import { Section } from "@/components/Section";
+import { SiteHeader } from "@/components/SiteHeader";
 import { DevCollectButton } from "@/components/DevCollectButton";
 import { LiveDashboard } from "@/components/LiveDashboard";
 import { TodayPanel } from "@/components/TodayPanel";
@@ -11,19 +12,7 @@ import { DataInfo } from "@/components/DataInfo";
 export default function Home() {
   return (
     <main>
-      <header className="border-b" style={{ borderColor: "var(--border)" }}>
-        <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
-          <p className="mb-1 text-xs font-semibold uppercase tracking-widest text-jmu-purple">
-            Unofficial &middot; Student Project
-          </p>
-          <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-            <span className="text-jmu-purple">JMU</span> Parking Tracker
-          </h1>
-          <p className="mt-2 max-w-2xl text-[color:var(--text-secondary)]">
-            See when commuter decks fill up and find the best time to park.
-          </p>
-        </div>
-      </header>
+      <SiteHeader />
 
       <Section id="live" title="Live Availability">
         {process.env.NODE_ENV !== "production" && <DevCollectButton />}
