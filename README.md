@@ -339,6 +339,22 @@ a mobile-width browser window.
 - There is **no historical data from before this app started collecting**.
   Nothing is backfilled or simulated to make early charts look fuller.
 
+## Visitor & pay parking, list view and directions
+
+- **Lot data** lives in `public/lots.json`: the 23 lots JMU's
+  [Lot Directory](https://www.jmu.edu/parking/lots/lot-directory.shtml)
+  lists with visitor or metered spaces, plus each tracked deck's street
+  address. The dashboard imports it and the Deck Map (`public/deck-map.html`)
+  fetches `/lots.json`, so edit that one file when JMU changes a lot. `map`
+  is the pin position in the map image (3400×2200 px).
+- JMU doesn't publish its pay-by-plate hourly rates online, so pay lots say
+  the rate is shown on the pay station and in ParkMobile.
+- These lots have **no live count**: JMU's feed only covers commuter decks.
+- **Directions** open Google Maps (app or website) with the deck or lot as
+  the destination. Lots without a street address use the nearest building
+  as the destination.
+- The map can open on a lot or deck: `/map?lot=d2-lot`, `/map?deck=ballard`.
+
 ## Known limitations
 
 - GitHub Actions scheduled workflows are best-effort on timing, not exact.

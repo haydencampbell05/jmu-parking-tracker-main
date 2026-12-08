@@ -1,0 +1,439 @@
+{
+  "_about": "Visitor and pay parking around JMU, plus the 5 tracked decks' addresses. Single source of truth: the dashboard imports this file and public/deck-map.html fetches it. Built from JMU's Lot Directory (jmu.edu/parking/lots/lot-directory.shtml), each lot's own page, the ParkMobile page and the visitor FAQ, checked December 2026. JMU does not publish its pay-by-plate hourly rates online. `map` is the pin position in deck-map.html's 3400x2200 map image.",
+  "updated": "2026-12-07",
+  "general": {
+    "visitorPermitOffice": "Parking & Transit Services, ground level of the Charlie Obaugh Auto Group Parking Deck, 280 Champions Dr. Mon–Fri 7 AM–5 PM, 540-568-3300.",
+    "afterHours": "Arriving when the permit office is closed? JMU says to park in R1, R2 or R4 Lot and get a visitor permit as soon as possible.",
+    "weekend": "Visitors don't need a permit from 3 PM Friday to 7 AM Monday and may park in commuter and resident lots then.",
+    "sourceUrl": "https://www.jmu.edu/parking/visitor/faq.shtml"
+  },
+  "decks": {
+    "ballard": {
+      "name": "Ballard Deck",
+      "mapKey": "ballard",
+      "address": "649 University Blvd, Harrisonburg, VA 22807",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/ballard-deck-commuter.shtml"
+    },
+    "charlie-obaugh": {
+      "name": "Charlie Obaugh Deck",
+      "mapKey": "obaugh",
+      "address": "280 Champions Dr, Harrisonburg, VA 22807",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/charlie-obaugh-auto-group-deck-commuter.shtml"
+    },
+    "chesapeake": {
+      "name": "Chesapeake Deck",
+      "mapKey": "chesapeake",
+      "address": "421 Chesapeake Ave, Harrisonburg, VA 22801",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/chesapeake-avenue-deck-commuter.shtml"
+    },
+    "mason": {
+      "name": "Mason Deck",
+      "mapKey": "mason",
+      "address": "715 S Mason St, Harrisonburg, VA 22801",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/mason-street-deck-commuter.shtml"
+    },
+    "warsaw": {
+      "name": "Warsaw Deck",
+      "mapKey": "warsaw",
+      "address": "157 Warsaw Ave, Harrisonburg, VA 22801",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/warsaw-ave-deck-commuter.shtml"
+    }
+  },
+  "lots": [
+    {
+      "id": "mason-pay-by-plate",
+      "name": "Mason Street Deck – Level 2 Pay-By-Plate",
+      "kind": "pay",
+      "spaces": 86,
+      "location": "Level 2 of the Mason Street Parking Deck. Enter from the S Mason St entrance.",
+      "address": "715 S Mason St, Harrisonburg, VA 22801",
+      "directions": "Mason Street Parking Deck, 715 S Mason St, Harrisonburg, VA 22801",
+      "whoCanPark": "Anyone making a short-term stop. No JMU permit needed. Health Center patients and Admissions tour visitors park free with a code.",
+      "howToPay": "Pay by plate at the pay station (card only, no cash) or in the ParkMobile app, zone 71007.",
+      "rate": "Not published online. Shown on the pay station and in ParkMobile before you pay (ParkMobile adds a $0.35 fee).",
+      "notes": "JMU lists a 45-minute limit Mon–Fri 7 AM–5 PM and 3 hours evenings and weekends. Check posted signs.",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/mason-street-deck-pay-by-plate.shtml",
+      "map": {
+        "x": 1058,
+        "y": 268
+      }
+    },
+    {
+      "id": "g-lot",
+      "name": "G Lot (Bookstore)",
+      "kind": "pay",
+      "spaces": 35,
+      "location": "Next to the University Bookstore off Bluestone Dr.",
+      "address": "241 Bluestone Dr, Harrisonburg, VA 22807",
+      "directions": "JMU G Lot, 241 Bluestone Dr, Harrisonburg, VA 22807",
+      "whoCanPark": "Anyone making a short-term stop in the metered spaces. No JMU permit needed.",
+      "howToPay": "Pay by plate at the pay station (card only, no cash) or in the ParkMobile app, zone 71005.",
+      "rate": "Not published online. Shown on the pay station and in ParkMobile before you pay (ParkMobile adds a $0.35 fee).",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/g-lot.shtml",
+      "map": {
+        "x": 1188,
+        "y": 970
+      }
+    },
+    {
+      "id": "d2-lot",
+      "name": "D2 Lot",
+      "kind": "pay",
+      "spaces": 10,
+      "location": "East Campus along Carrier Dr, near King Hall and Engineering/Geosciences.",
+      "address": "900 Carrier Dr, Harrisonburg, VA 22807",
+      "directions": "JMU D2 Lot, 900 Carrier Dr, Harrisonburg, VA 22807",
+      "whoCanPark": "Anyone making a short-term stop in the metered spaces. No JMU permit needed.",
+      "howToPay": "Pay by plate at the pay station (card only, no cash) or in the ParkMobile app, zone 71002.",
+      "rate": "Not published online. Shown on the pay station and in ParkMobile before you pay (ParkMobile adds a $0.35 fee).",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/d2-lot.shtml",
+      "map": {
+        "x": 2310,
+        "y": 1160
+      }
+    },
+    {
+      "id": "d3-lot",
+      "name": "D3 Lot",
+      "kind": "pay",
+      "spaces": 9,
+      "location": "East Campus by the Transit Hub, across from the Festival Conference and Student Center.",
+      "address": "591 Soccer Field Service Dr, Harrisonburg, VA 22807",
+      "directions": "JMU D3 Lot, Festival Conference and Student Center, Harrisonburg, VA 22807",
+      "whoCanPark": "Anyone making a short-term stop in the metered spaces. No JMU permit needed.",
+      "howToPay": "Pay by plate at the pay station (card only, no cash) or in the ParkMobile app, zone 71003.",
+      "rate": "Not published online. Shown on the pay station and in ParkMobile before you pay (ParkMobile adds a $0.35 fee).",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/d3-lot.shtml",
+      "map": {
+        "x": 2556,
+        "y": 1450
+      }
+    },
+    {
+      "id": "forbes-meter-lot",
+      "name": "Forbes Meter Lot",
+      "kind": "pay",
+      "spaces": 8,
+      "location": "By the Forbes Center for the Performing Arts, off S Main St.",
+      "address": null,
+      "directions": "Forbes Center for the Performing Arts, Harrisonburg, VA 22807",
+      "whoCanPark": "Anyone making a short-term stop. No JMU permit needed.",
+      "howToPay": "Pay by plate at the pay station (card only, no cash) or in the ParkMobile app, zone 71004.",
+      "rate": "Not published online. Shown on the pay station and in ParkMobile before you pay (ParkMobile adds a $0.35 fee).",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/forbes-meter-lot.shtml",
+      "map": {
+        "x": 518,
+        "y": 265
+      }
+    },
+    {
+      "id": "harrison-service-area",
+      "name": "Harrison Service Area",
+      "kind": "pay",
+      "spaces": 8,
+      "location": "Bluestone Area, between Harrison and Gifford Halls.",
+      "address": null,
+      "directions": "Harrison Hall, James Madison University, Harrisonburg, VA 22807",
+      "whoCanPark": "Anyone making a short-term stop. No JMU permit needed.",
+      "howToPay": "Pay by plate at the pay station (card only, no cash) or in the ParkMobile app, zone 71006.",
+      "rate": "Not published online. Shown on the pay station and in ParkMobile before you pay (ParkMobile adds a $0.35 fee).",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/harrison-service-area.shtml",
+      "map": {
+        "x": 634,
+        "y": 692
+      }
+    },
+    {
+      "id": "chappelear-service-area",
+      "name": "Chappelear Service Area",
+      "kind": "pay",
+      "spaces": 9,
+      "location": "Village Area, by Chappelear Hall off Carrier Dr.",
+      "address": "370 Carrier Dr, Harrisonburg, VA 22807",
+      "directions": "Chappelear Hall, 370 Carrier Dr, Harrisonburg, VA 22807",
+      "whoCanPark": "Anyone making a short-term stop. No JMU permit needed.",
+      "howToPay": "Pay by plate at the pay station (card only, no cash) or in the ParkMobile app, zone 71001.",
+      "rate": "Not published online. Shown on the pay station and in ParkMobile before you pay (ParkMobile adds a $0.35 fee).",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/chappelear-service-area.shtml",
+      "map": {
+        "x": 1408,
+        "y": 1100
+      }
+    },
+    {
+      "id": "walnut-lane",
+      "name": "Walnut Lane",
+      "kind": "pay",
+      "spaces": 9,
+      "location": "North end of campus on Walnut Ln, off W Grace St.",
+      "address": null,
+      "directions": "Walnut Ln, Harrisonburg, VA 22801",
+      "whoCanPark": "Anyone making a short-term stop. No JMU permit needed.",
+      "howToPay": "Pay at the pay station (card only, no cash) or in the ParkMobile app, zone 71008.",
+      "rate": "Not published online. Shown on the pay station and in ParkMobile before you pay (ParkMobile adds a $0.35 fee).",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/walnut-lane.shtml",
+      "map": {
+        "x": 743,
+        "y": 75
+      }
+    },
+    {
+      "id": "burruss-service-area",
+      "name": "Burruss Service Area",
+      "kind": "pay",
+      "spaces": 6,
+      "location": "By Burruss Hall off Madison Dr.",
+      "address": "810 Madison Dr, Harrisonburg, VA 22807",
+      "directions": "Burruss Hall, 810 Madison Dr, Harrisonburg, VA 22807",
+      "whoCanPark": "Anyone making a short-term stop in the metered spaces. No JMU permit needed.",
+      "howToPay": "Pay at the pay station (card only, no cash). JMU only lists a ParkMobile zone here for the EV charging spaces.",
+      "rate": "Not published online. Shown on the pay station before you pay.",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/burruss-service-area.shtml",
+      "map": {
+        "x": 1000,
+        "y": 470
+      }
+    },
+    {
+      "id": "obaugh-visitor",
+      "name": "Charlie Obaugh Deck – Level G Visitor Spaces",
+      "kind": "visitor",
+      "spaces": 6,
+      "location": "Ground level of the Charlie Obaugh Auto Group Parking Deck, where the visitor permit office is.",
+      "address": "280 Champions Dr, Harrisonburg, VA 22807",
+      "directions": "Charlie Obaugh Auto Group Parking Deck, 280 Champions Dr, Harrisonburg, VA 22807",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services in this deck (Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "notes": "No overnight parking. Height clearance 7'2\".",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/charlie-obaugh-auto-group-deck-faculty-staff.shtml",
+      "map": {
+        "x": 872,
+        "y": 1176
+      }
+    },
+    {
+      "id": "alumni-drive",
+      "name": "Alumni Drive",
+      "kind": "visitor",
+      "spaces": 6,
+      "location": "East Campus by the Leeolou Alumni Center.",
+      "address": null,
+      "directions": "Leeolou Alumni Center, Harrisonburg, VA 22807",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "notes": "3 of the spaces are for Alumni Center visitors.",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/alumni-drive.shtml",
+      "map": {
+        "x": 2382,
+        "y": 1250
+      }
+    },
+    {
+      "id": "ott-street",
+      "name": "Ott Street",
+      "kind": "visitor",
+      "spaces": 6,
+      "location": "In front of Wine-Price Hall.",
+      "address": null,
+      "directions": "Wine-Price Hall, James Madison University, Harrisonburg, VA 22807",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/ott-street.shtml",
+      "map": {
+        "x": 1290,
+        "y": 515
+      }
+    },
+    {
+      "id": "n-lot",
+      "name": "N Lot",
+      "kind": "visitor",
+      "spaces": 2,
+      "location": "East of Wine-Price Hall, entered from Martin Luther King Jr Way.",
+      "address": "309 Martin Luther King Jr Way, Harrisonburg, VA 22801",
+      "directions": "JMU N Lot, 309 Martin Luther King Jr Way, Harrisonburg, VA 22801",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/n-lot.shtml",
+      "map": {
+        "x": 1450,
+        "y": 544
+      }
+    },
+    {
+      "id": "p-lot",
+      "name": "P Lot",
+      "kind": "visitor",
+      "spaces": 3,
+      "location": "Along Bluestone Dr next to I-81, near Newman Lake.",
+      "address": "450 Bluestone Dr, Harrisonburg, VA 22807",
+      "directions": "JMU P Lot, 450 Bluestone Dr, Harrisonburg, VA 22807",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/p-lot.shtml",
+      "map": {
+        "x": 950,
+        "y": 1416
+      }
+    },
+    {
+      "id": "e-lot",
+      "name": "E Lot",
+      "kind": "visitor",
+      "spaces": 1,
+      "location": "Off Harrison St by the JMAC buildings.",
+      "address": "1015 Harrison St, Harrisonburg, VA 22801",
+      "directions": "1015 Harrison St, Harrisonburg, VA 22801",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/e-lot.shtml",
+      "map": {
+        "x": 306,
+        "y": 462
+      }
+    },
+    {
+      "id": "alumnae-service-drive",
+      "name": "Alumnae Service Drive",
+      "kind": "visitor",
+      "spaces": 1,
+      "location": "By Alumnae Hall on the Quad.",
+      "address": null,
+      "directions": "Alumnae Hall, James Madison University, Harrisonburg, VA 22807",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/alumnae-sdr.shtml",
+      "map": {
+        "x": 868,
+        "y": 540
+      }
+    },
+    {
+      "id": "memorial-hall",
+      "name": "Memorial Hall",
+      "kind": "visitor",
+      "spaces": 1,
+      "location": "At Memorial Hall, off S High St (shown in the map's top-right inset).",
+      "address": null,
+      "directions": "Memorial Hall, James Madison University, Harrisonburg, VA 22801",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/memorial-hall.shtml",
+      "map": {
+        "x": 1630,
+        "y": 318
+      }
+    },
+    {
+      "id": "wmra-lot",
+      "name": "WMRA Lot",
+      "kind": "visitor",
+      "spaces": 10,
+      "location": "Home of the WMRA and WXJM radio stations on Reservoir St (shown in the map's inset).",
+      "address": "983 Reservoir St, Harrisonburg, VA 22801",
+      "directions": "983 Reservoir St, Harrisonburg, VA 22801",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/wmra-lot.shtml",
+      "map": {
+        "x": 2552,
+        "y": 852
+      }
+    },
+    {
+      "id": "755-mlk",
+      "name": "755 Martin Luther King Jr Way",
+      "kind": "visitor",
+      "spaces": 7,
+      "location": "755 MLK Jr Way, east of campus (shown in the map's inset).",
+      "address": "755 Martin Luther King Jr Way, Harrisonburg, VA 22801",
+      "directions": "755 Martin Luther King Jr Way, Harrisonburg, VA 22801",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/755-martin-luther-king-jr-way.shtml",
+      "map": {
+        "x": 2600,
+        "y": 905
+      }
+    },
+    {
+      "id": "380-university-blvd",
+      "name": "380 University Boulevard",
+      "kind": "visitor",
+      "spaces": 9,
+      "location": "380 University Blvd, east of Reservoir St (shown in the map's corner).",
+      "address": "380 University Blvd, Harrisonburg, VA 22801",
+      "directions": "380 University Blvd, Harrisonburg, VA 22801",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "notes": "No overnight parking.",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/380-university-boulevard.shtml",
+      "map": {
+        "x": 3125,
+        "y": 1960
+      }
+    },
+    {
+      "id": "220-university-blvd",
+      "name": "220 University Boulevard",
+      "kind": "visitor",
+      "spaces": 5,
+      "location": "Near Sylvia's Pets on University Blvd (shown in the map's corner inset).",
+      "address": "220 University Blvd, Harrisonburg, VA 22801",
+      "directions": "220 University Blvd, Harrisonburg, VA 22801",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/220-university-boulevard.shtml",
+      "map": {
+        "x": 3298,
+        "y": 1985
+      }
+    },
+    {
+      "id": "ejc-arboretum-main",
+      "name": "EJC Arboretum Main Lot",
+      "kind": "visitor",
+      "spaces": 9,
+      "location": "Entrance of the Edith J. Carrier Arboretum, off University Blvd.",
+      "address": null,
+      "directions": "Edith J. Carrier Arboretum, Harrisonburg, VA 22807",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/ejc-arboretum-main-lot.shtml",
+      "map": {
+        "x": 1968,
+        "y": 1872
+      }
+    },
+    {
+      "id": "ejc-arboretum-plecker",
+      "name": "EJC Arboretum Plecker Lot",
+      "kind": "visitor",
+      "spaces": 7,
+      "location": "By the Frances Plecker Arboretum Education Building.",
+      "address": null,
+      "directions": "Frances Plecker Education Center, Edith J. Carrier Arboretum, Harrisonburg, VA 22807",
+      "whoCanPark": "Visitors with a JMU visitor permit. No permit needed from 3 PM Friday to 7 AM Monday.",
+      "howToPay": "Free. Get a free visitor permit at Parking & Transit Services (Charlie Obaugh deck, ground level, Mon–Fri 7 AM–5 PM). Your license plate is your permit.",
+      "rate": "Free",
+      "url": "https://www.jmu.edu/parking/lots/all-lots/ejc-arboretum-plecker-lot.shtml",
+      "map": {
+        "x": 1985,
+        "y": 1945
+      }
+    }
+  ]
+}
