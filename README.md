@@ -190,6 +190,8 @@ See `db/migrations/001_init.sql`, `002_materialized_views.sql`, and
    - `COLLECTOR_CONTACT_URL` (optional) — your repo URL, sent as part of
      the User-Agent header on requests to jmu.edu so JMU can identify the
      traffic if they ever need to.
+   - `RESEND_API_KEY` and `REPORT_TO_EMAIL` (optional) — turn on the
+     "Report an issue" emails. See "Count issue reports" below.
 4. Deploy. Note the resulting URL (e.g. `https://jmu-parking-tracker.vercel.app`).
 
 ### 3. Turn on the scheduler (GitHub Actions)
@@ -354,6 +356,26 @@ a mobile-width browser window.
   the destination. Lots without a street address use the nearest building
   as the destination.
 - The map can open on a lot or deck: `/map?lot=d2-lot`, `/map?deck=ballard`.
+
+## Count issue reports
+
+"Report an issue" on each deck (cards and list view) opens a form: deck,
+what's wrong, and optionally the open spaces the person saw and a comment.
+The email also includes the count the site was showing when they opened the
+form. `POST /api/report` validates it and emails it through
+[Resend](https://resend.com). Nothing is stored in Supabase.
+
+Setup:
+
+1. Create a free Resend account and an API key (resend.com -> API Keys).
+2. In Vercel -> Project Settings -> Environment Variables, add
+   `RESEND_API_KEY` and `REPORT_TO_EMAIL`, then redeploy. Without your own
+   verified domain, Resend only delivers to the address you signed up with,
+   so use that as `REPORT_TO_EMAIL`.
+
+Spam protection is light: a hidden form field that bots fill in, and a limit
+of 5 reports per visitor per 10 minutes, kept in memory per server
+instance (it resets when Vercel starts a new one).
 
 ## Known limitations
 

@@ -17,7 +17,7 @@ export interface LiveDeck {
   isBest: boolean;
 }
 
-export function DeckCard({ deck }: { deck: LiveDeck }) {
+export function DeckCard({ deck, onReport }: { deck: LiveDeck; onReport?: (slug: string) => void }) {
   const color = deckColor(deck.slug);
   const directions = deckDirectionsUrl(deck.slug);
 
@@ -59,16 +59,27 @@ export function DeckCard({ deck }: { deck: LiveDeck }) {
         )}
       </p>
 
-      {directions && (
+      {(directions || onReport) && (
         <div className="mt-auto flex flex-wrap gap-x-4 gap-y-1 border-t pt-3 text-sm" style={{ borderColor: "var(--border)" }}>
-          <a
-            href={directions}
-            target="_blank"
-            rel="noopener"
-            className="font-semibold text-jmu-purple underline-offset-2 hover:underline dark:text-jmu-gold"
-          >
-            Directions
-          </a>
+          {directions && (
+            <a
+              href={directions}
+              target="_blank"
+              rel="noopener"
+              className="font-semibold text-jmu-purple underline-offset-2 hover:underline dark:text-jmu-gold"
+            >
+              Directions
+            </a>
+          )}
+          {onReport && (
+            <button
+              type="button"
+              onClick={() => onReport(deck.slug)}
+              className="font-semibold text-jmu-purple underline-offset-2 hover:underline dark:text-jmu-gold"
+            >
+              Report an issue
+            </button>
+          )}
         </div>
       )}
     </div>

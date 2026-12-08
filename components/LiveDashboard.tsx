@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { DeckCard, type LiveDeck } from "./DeckCard";
 import { DeckList } from "./DeckList";
+import { ReportIssueDialog } from "./ReportIssueDialog";
 import { fetchApi, friendlyApiErrorMessage, type ApiError } from "@/lib/fetchJson";
 import { onCollected } from "@/lib/collectBus";
 
@@ -61,6 +62,7 @@ export function LiveDashboard() {
   const [decks, setDecks] = useState<LiveApiDeck[] | null>(null);
   const [error, setError] = useState<ApiError | null>(null);
   const [view, setView] = useState<View>("cards");
+  const [reportSlug, setReportSlug] = useState<string | null>(null);
 
   // Remember the Cards/List choice on this device (best effort).
   useEffect(() => {
@@ -144,13 +146,15 @@ export function LiveDashboard() {
             <DeckCard
               key={deck.slug}
               deck={{ ...deck, isBest: deck.slug === bestSlug && deck.availableSpaces !== null }}
+              onReport={setReportSlug}
             />
           ))}
         </div>
       ) : (
-        <DeckList decks={decks} />
+        <DeckList decks={decks} onReport={setReportSlug} />
       )}
       <p className="mt-3 text-xs text-[color:var(--text-muted)]">Updates approximately every minute.</p>
+      <ReportIssueDialog decks={decks} deckSlug={reportSlug} onClose={() => setReportSlug(null)} />
     </div>
   );
 }
