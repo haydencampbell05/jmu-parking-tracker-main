@@ -2,6 +2,7 @@
 
 import { deckColor } from "@/lib/colors";
 import { formatClockTime } from "@/lib/time";
+import { deckDirectionsUrl } from "@/lib/lots";
 import { StatusBadge } from "./StatusBadge";
 import type { AvailabilityStatus } from "@/lib/types";
 
@@ -18,6 +19,7 @@ export interface LiveDeck {
 
 export function DeckCard({ deck }: { deck: LiveDeck }) {
   const color = deckColor(deck.slug);
+  const directions = deckDirectionsUrl(deck.slug);
 
   return (
     <div
@@ -56,6 +58,19 @@ export function DeckCard({ deck }: { deck: LiveDeck }) {
           <span className="block">Capacity unconfirmed — status uses space-count thresholds.</span>
         )}
       </p>
+
+      {directions && (
+        <div className="mt-auto flex flex-wrap gap-x-4 gap-y-1 border-t pt-3 text-sm" style={{ borderColor: "var(--border)" }}>
+          <a
+            href={directions}
+            target="_blank"
+            rel="noopener"
+            className="font-semibold text-jmu-purple underline-offset-2 hover:underline dark:text-jmu-gold"
+          >
+            Directions
+          </a>
+        </div>
+      )}
     </div>
   );
 }
