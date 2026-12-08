@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
   title: "Deck Map · JMU Parking Tracker",
@@ -27,7 +28,7 @@ export default async function MapPage({
   const hash = mapHash(await searchParams);
   return (
     <main>
-      <SiteHeader />
+      <SiteHeader title="Deck Map" crumbs={[{ label: "Deck Map", href: "/map" }]} />
 
       <section className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
         {/* The map is a self-contained page (public/deck-map.html). Loading it in an
@@ -47,10 +48,7 @@ export default async function MapPage({
         </p>
       </section>
 
-      <footer className="mx-auto max-w-6xl px-4 pb-10 pt-4 text-xs text-[color:var(--text-muted)] sm:px-6">
-        Not an official JMU website. Parking availability data is sourced from JMU&apos;s own public
-        commuter parking feed.
-      </footer>
+      <SiteFooter />
     </main>
   );
 }
